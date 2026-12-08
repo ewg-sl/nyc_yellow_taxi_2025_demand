@@ -15,9 +15,9 @@
 
 ## Скриншоты
 
-![Интерфейс приложения](images/screenshot_1.png)
+![Интерфейс приложения](images/screenshot_1.PNG)
 
-![Таблица топ-15 зон](images/screenshot_2.png)
+![Таблица топ-15 зон](images/screenshot_2.PNG)
 
 ## Метрики модели
 
